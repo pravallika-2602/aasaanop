@@ -1,0 +1,1 @@
+SELECT string_agg(proname || '(' || pg_get_function_arguments(oid) || ')', E'\n') FROM pg_proc WHERE proname IN ('increment_verify_attempts', 'get_admin_dashboard_stats', 'generate_monthly_payouts', 'check_for_security_anomalies', 'generate_slots_from_templates', 'adjust_wallet_balance', 'log_medical_access_auto', 'log_audit_event');

@@ -1,0 +1,22 @@
+﻿
+  
+   ID                                   | NAME                       | SLUG                       | STATUS | VERSION | UPDATED_AT (UTC)    
+  --------------------------------------|----------------------------|----------------------------|--------|---------|---------------------
+   932dc5f8-81b5-48f0-be62-961164e3c6f5 | auth-logout                | auth-logout                | ACTIVE | 59      | 2026-03-05 12:47:48 
+   112a3415-d211-4195-88f0-f4f7cf28bb9a | auth-me                    | auth-me                    | ACTIVE | 61      | 2026-03-05 12:47:48 
+   ae1e4323-6923-44c9-b5ce-6816799dc7cd | send-otp                   | send-otp                   | ACTIVE | 64      | 2026-03-06 19:35:35 
+   91ea89ec-3395-4341-94bf-ddbbb297725e | verify-otp                 | verify-otp                 | ACTIVE | 72      | 2026-03-06 19:35:54 
+   5d42e8df-5690-45b9-b8f5-84e73967ebcd | send-appointment-reminders | send-appointment-reminders | ACTIVE | 47      | 2026-03-05 12:47:48 
+   30adabd4-3915-4d96-80f8-76af315a558b | send-booking-confirmation  | send-booking-confirmation  | ACTIVE | 47      | 2026-03-05 12:47:48 
+   fa5a67c0-e2e8-4ba1-8843-1b7ff883eb46 | api-wallet                 | api-wallet                 | ACTIVE | 44      | 2026-03-05 12:47:48 
+   70295c90-e964-4ef5-a760-4efb05638708 | api-booking                | api-booking                | ACTIVE | 48      | 2026-03-05 12:47:48 
+   8c79b063-e0e7-4f74-9b5d-865a7997634e | auth-email-2fa             | auth-email-2fa             | ACTIVE | 46      | 2026-03-06 19:09:29 
+   6114a820-1bf9-454d-aecd-c0875d05304f | webhook-phonepe            | webhook-phonepe            | ACTIVE | 46      | 2026-03-05 12:47:48 
+   b53e2419-ade4-479c-9e21-292c539ba915 | auth-otp                   | auth-otp                   | ACTIVE | 38      | 2026-03-05 12:47:48 
+   0d030fbf-da56-4279-b309-cb1cd2cb4f47 | send-whatsapp-token        | send-whatsapp-token        | ACTIVE | 38      | 2026-03-05 12:47:48 
+   55a3fc2a-f5a9-4932-9ff4-1aa12eabb213 | enforce-subscriptions      | enforce-subscriptions      | ACTIVE | 33      | 2026-03-05 12:47:48 
+   0ea467f2-ce68-4095-9f18-c2fa0d4a510d | notify-report              | notify-report              | ACTIVE | 33      | 2026-03-05 12:47:48 
+   9d59822a-9432-45f4-b767-139ee2b5c5a8 | send-email                 | send-email                 | ACTIVE | 29      | 2026-03-05 12:47:48 
+   e5d14aa7-041a-4572-a360-9699b3bc1691 | test-deploy                | test-deploy                | ACTIVE | 16      | 2026-03-05 12:47:48 
+   17709f5c-8909-47d3-bf3c-aca8bbda61e6 | admin-init                 | admin-init                 | ACTIVE | 6       | 2026-03-04 15:18:33 
+

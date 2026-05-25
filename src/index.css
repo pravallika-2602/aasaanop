@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import './styles/design-system.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   AASAANOP Design System
+   Primary: #2596BE  →  HSL 199 67% 43%
+   4px base grid
+   ============================================================ */
+
+@layer base {
+  :root {
+    /* Brand */
+    --aasaan-primary: 199 67% 43%;
+    --aasaan-primary-light: 199 67% 55%;
+    --aasaan-primary-dark: 199 67% 32%;
+    --aasaan-primary-soft: 199 67% 95%;
+
+    /* Semantic */
+    --background: 0 0% 100%;
+    --foreground: 215 28% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 28% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 28% 12%;
+
+    --primary: 199 67% 43%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 199 40% 94%;
+    --secondary-foreground: 199 67% 30%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 199 40% 94%;
+    --accent-foreground: 199 67% 30%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 214 20% 90%;
+    --input: 214 20% 90%;
+    --ring: 199 67% 43%;
+
+    --radius: 0.5rem;
+
+    /* Sidebar */
+    --sidebar-background: 199 30% 98%;
+    --sidebar-foreground: 215 28% 12%;
+    --sidebar-primary: 199 67% 43%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 199 40% 94%;
+    --sidebar-accent-foreground: 199 67% 30%;
+    --sidebar-border: 214 20% 90%;
+    --sidebar-ring: 199 67% 43%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(199 67% 43%), hsl(199 67% 55%));
+    --gradient-primary-hover: linear-gradient(135deg, hsl(199 67% 38%), hsl(199 67% 48%));
+    --gradient-hero: linear-gradient(160deg, hsl(199 67% 43% / 0.08) 0%, hsl(199 67% 55% / 0.04) 100%);
+
+    /* Shadows */
+    --shadow-primary: 0 4px 16px -4px hsl(199 67% 43% / 0.35);
+    --shadow-card: 0 2px 12px -4px hsl(215 28% 12% / 0.08);
+    --shadow-elevated: 0 8px 32px -8px hsl(215 28% 12% / 0.12);
+
+    /* 4px grid spacing scale */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+    --space-12: 48px;
+    --space-16: 64px;
+  }
+
+  .dark {
+    --background: 215 28% 9%;
+    --foreground: 210 30% 96%;
+
+    --card: 215 28% 12%;
+    --card-foreground: 210 30% 96%;
+
+    --popover: 215 28% 12%;
+    --popover-foreground: 210 30% 96%;
+
+    --primary: 199 67% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 28% 18%;
+    --secondary-foreground: 210 30% 80%;
+
+    --muted: 215 28% 18%;
+    --muted-foreground: 215 20% 55%;
+
+    --accent: 215 28% 18%;
+    --accent-foreground: 210 30% 80%;
+
+    --destructive: 0 63% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 28% 20%;
+    --input: 215 28% 20%;
+    --ring: 199 67% 50%;
+
+    --sidebar-background: 215 28% 7%;
+    --sidebar-foreground: 210 30% 90%;
+    --sidebar-primary: 199 67% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 28% 18%;
+    --sidebar-accent-foreground: 210 30% 80%;
+    --sidebar-border: 215 28% 20%;
+    --sidebar-ring: 199 67% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Inter', sans-serif;
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .shadow-primary {
+    box-shadow: var(--shadow-primary);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
