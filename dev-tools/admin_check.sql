@@ -1,0 +1,1 @@
+SELECT table_name FROM information_schema.tables WHERE table_schema = 'public' AND table_name IN ('subscription_plans', 'subscriptions', 'payout_logs', 'audit_logs', 'platform_settings', 'support_tickets');

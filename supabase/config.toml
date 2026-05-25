@@ -1,0 +1,38 @@
+project_id = "djpihxmlawigeyqrojgq"
+
+[functions.send-otp]
+verify_jwt = false
+
+[functions.verify-otp]
+verify_jwt = false
+
+[functions.auth-me]
+verify_jwt = false
+
+[functions.auth-logout]
+verify_jwt = false
+
+[functions.send-booking-confirmation]
+verify_jwt = false
+
+[functions.send-appointment-reminders]
+verify_jwt = false
+
+[functions.auth-email-2fa]
+verify_jwt = false
+
+[functions.auth-otp]
+verify_jwt = false
+
+[functions.api-recharge]
+verify_jwt = true
+
+[functions.send-whatsapp-token]
+verify_jwt = true
+
+[functions.send-whatsapp-chat]
+verify_jwt = true
+
+[functions.twilio-whatsapp-webhook]
+verify_jwt = false
+

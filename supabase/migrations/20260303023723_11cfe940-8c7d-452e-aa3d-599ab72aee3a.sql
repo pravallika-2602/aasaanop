@@ -1,0 +1,1 @@
+UPDATE public.hospitals SET accepts_aarogyasri = true WHERE id = '00000002-0000-0000-0000-000000000004';

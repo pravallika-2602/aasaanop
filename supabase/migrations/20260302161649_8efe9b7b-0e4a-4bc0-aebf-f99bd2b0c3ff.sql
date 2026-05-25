@@ -1,0 +1,1 @@
+ALTER TABLE public.hospitals ADD COLUMN IF NOT EXISTS accepts_aarogyasri boolean NOT NULL DEFAULT false;
